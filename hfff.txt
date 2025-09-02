@@ -1,1 +1,1 @@
-tset  was 
+tset  was  git config --global user.email "r3xxuu@gmail.com" cx nzlkxscklsdfsdnklfnlksdcvlnksdlknf
